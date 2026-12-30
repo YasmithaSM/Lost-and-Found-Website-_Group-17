@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
         <link rel="stylesheet" href="../CSS/lost-items.css">
+        <link rel="stylesheet" href="../CSS/style.css">
 
     <title>Lost Items</title> 
 </head>
@@ -15,7 +16,7 @@
         <nav>   
             <ul>
                 <li><a href="home.html">Home</a></li>
-                <li><a href="lost-items.html">Lost Items</a></li>
+                <li><a href="lost-items.html" class="active">Lost Items</a></li>
                 <li><a href="found-items.html">Found Items</a></li>
                 <li><a href="report-lost.html">Report Lost</a></li>
                 <li><a href="report-found.html">Report Found</a></li>
@@ -25,7 +26,8 @@
         </nav>
     </header>
 
-    <div class="container lost-items-container">
+    <main class="lost-items page">
+    <div class="lost-items-container">
 
         <section class="page-heading">
             <h1>Lost Items</h1>
@@ -47,9 +49,9 @@
 
         <section class="items-grid" id="itemsContainer"> 
 
-        <div class="item-card" data-category="other">
+        <div class="item-card2" data-category="other">
             <div class="item-info">
-                <img src="lost_item1.jpg" alt="Lost Item 1">
+                <img src="..//Images/lost_item1.jpg" alt="Lost Item 1">
                 <h2>Black Wallet</h2>
                 <p>Category: Other</p>
                 <p>Lost on: 2026-11-01</p>
@@ -58,9 +60,9 @@
             </div>
         </div>
 
-        <div class="item-card" data-category="accessories">
+        <div class="item-card2" data-category="accessories">
             <div class="item-info">
-                <img src="lost_item2.jpg" alt="Lost Item 2">
+                <img src="..//Images/lost_item2.jpg" alt="Lost Item 2">
                 <h2>Silver watch</h2>
                 <p>Category: Accessories</p>
                 <p>Lost on: 2026-11-10</p>
@@ -68,9 +70,19 @@
                 <p>Description: A silver women watch.</p>
             </div>
         </div>
+                <div class="item-card2" data-category="documents">
+            <div class="item-info">
+                <img src="..//Images/lost_item3.jpg" alt="Lost Item 3">
+                <h2>Note Book</h2>
+                <p>Category: Documents</p>
+                <p>Lost on: 2026-11-11</p>
+                <p>Location: Library</p>
+                <p>Description: A lab practical book. </p>
+            </div>
+        </div>
         </section> 
     </div>
-   
+    </main>
         <footer>
             <p>&copy; 2026 Lost & Found Portal. All rights reserved.</p>
         </footer>

@@ -156,7 +156,7 @@
     margin-bottom: 35px;
     background: linear-gradient(135deg, #013328, #245C4B);
     border-radius: 18px;
-    color: #FFFFFF;
+    color: #f1faa6;
     position: relative;
     overflow: hidden;
 }
@@ -173,6 +173,9 @@
 }
 
 /* Search Section */
+
+/* Search Section */
+
 .search-section {
     display: flex;
     justify-content: center;
@@ -184,11 +187,13 @@
 
 .search-section input {
     flex: 1;
-    padding: 15px 20px;
+    height: 48px;
+    padding: 0 20px;
     border: 2px solid #E3DCD2;
     border-radius: 30px;
     outline: none;
     font-size: 15px;
+    margin: 0;
 }
 
 .search-section input:focus {
@@ -196,17 +201,30 @@
 }
 
 .search-section button {
-    padding: 15px 30px;
+    height: 48px;
+    padding: 0 30px;
     border: none;
     border-radius: 30px;
     background-color: #013328;
     color: #FFFFFF;
     cursor: pointer;
     transition: 0.3s;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0;
+    line-height: normal;
 }
 
 .search-section button:hover {
     background-color: #CC8B65;
+}
+.search-section select {
+    height: 48px;
+    margin: 0;
+    box-sizing: border-box;
 }
 
 /* Category Section */
@@ -261,7 +279,7 @@
     align-items: center;
     gap: 12px;
     padding: 15px;
-    background-color: #F5F0E9;
+    background-color: #f8c175;
     border-radius: 15px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
@@ -297,6 +315,7 @@
     font-size: 12px;
     margin: 7px 0;
 }
+
 
 /* View Details Button */
 .item-card button {
@@ -824,90 +843,6 @@ footer {
         animation: none !important;
         transition: none !important;
     }
-}
-
-   LOST ITEMS PAGE
-
-body {
-    margin: 0;
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: #f8f5f0;
-}
-
-/* Main Container */
-.container {
-    width: 90%;
-    max-width: 1200px;
-    margin: auto;
-    padding: 30px 0;
-}
-
-/* Page Heading */
-.page-heading {
-    text-align: center;
-    padding: 10px;
-    margin-bottom: 35px;
-    background: linear-gradient(135deg, #013328, #245C4B);
-    border-radius: 18px;
-    color: white;
-    position: relative;
-    overflow: hidden;
-}
-
-.page-heading h1 {
-    margin: 0;
-    font-size: 40px;     
-    color:white !important;
-}
-
-.page-heading p {
-    margin-top: 10px;
-    font-size: 18px;
-    color: white !important;
-
-}
-
-/* Search Section */
-.search-section {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 15px;
-    flex-wrap: wrap;
-    margin-bottom: 40px;
-}
-
-.search-section input,
-.search-section select {
-    padding: 12px 15px;
-    border: 2px solid #ddd;
-    border-radius: 25px;
-    font-size: 16px;
-    outline: none;
-}
-
-.search-section input {
-    width: 320px;
-}
-
-.search-section input:focus,
-.search-section select:focus {
-    border-color: #CC8B65;
-}
-
-.search-section button {
-    padding: 12px 28px;
-    border: none;
-    border-radius: 25px;
-    background: #013328;
-    color: white;
-    font-size: 15px;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.search-section button:hover {
-    background: #CC8B65;
 }
 
 
